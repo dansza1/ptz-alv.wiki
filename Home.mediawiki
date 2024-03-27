@@ -1,0 +1,6 @@
+Grid View:
+<img width="1432" alt="Screenshot 2024-03-27 at 17 12 32" src="https://github.com/dansza1/ptz-alv/assets/157985366/3645e514-7090-48d1-919b-364f2d91fdf5">
+
+List View:
+<img width="1438" alt="Screenshot 2024-03-27 at 17 13 01" src="https://github.com/dansza1/ptz-alv/assets/157985366/f22d9b04-3b28-4e4e-b358-2a411837d590">
+
